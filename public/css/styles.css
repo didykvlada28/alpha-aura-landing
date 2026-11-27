@@ -391,7 +391,101 @@ a.btn--whatsapp:hover {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 42%;
+  object-position: center 35%;
+}
+
+.hero__media picture {
+  position: absolute;
+  inset: 0;
+}
+
+.hero__media video {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.hero__media .hero__fallback-img {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.hero__title {
+  max-width: 16ch;
+}
+
+.hero__support {
+  font-family: var(--font-display);
+  font-size: clamp(1.25rem, 2.5vw, 1.6rem);
+  color: var(--gold-light);
+  letter-spacing: 0.04em;
+  margin-bottom: 0.35rem;
+}
+
+.invite-dates {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 2rem auto 0;
+  max-width: 34rem;
+  text-align: center;
+}
+
+.invite-date {
+  border: 1px solid rgba(228, 212, 168, 0.22);
+  padding: 1.25rem 1rem 1.35rem;
+  background: rgba(26, 24, 22, 0.35);
+}
+
+.invite-date h3 {
+  font-size: clamp(1.15rem, 2.4vw, 1.45rem);
+  color: var(--ivory);
+  margin-bottom: 0.35rem;
+}
+
+.invite-date p {
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(249, 246, 241, 0.55);
+  margin-bottom: 1rem;
+}
+
+.invite-date .btn {
+  width: 100%;
+  font-size: 0.62rem;
+  padding: 0.7rem 0.85rem;
+}
+
+.invite-pricing {
+  margin-top: 1.75rem;
+}
+
+.invite-duo {
+  margin-top: 0.85rem;
+  color: rgba(249, 246, 241, 0.78);
+  font-size: 0.95rem;
+}
+
+.invite-duo strong {
+  color: var(--gold-light);
+  font-weight: 500;
+}
+
+.chapel-address {
+  margin-top: 1.5rem;
+  font-size: 0.92rem;
+  color: var(--earth);
+}
+
+.chapel-address a {
+  color: var(--gold);
+  border-bottom: 1px solid rgba(184, 149, 74, 0.35);
+}
+
+.chapel-address a:hover {
+  border-color: var(--gold);
 }
 
 .hero__overlay {
@@ -657,7 +751,7 @@ a.btn--whatsapp:hover {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 18%;
+  object-position: center 30%;
 }
 
 .img-focus-face {
@@ -949,7 +1043,7 @@ a.btn--whatsapp:hover {
   border-color: var(--ivory);
 }
 
-/* Featured location (Jewel Hotel) */
+/* Featured location (The Chapel, Jaffa Hotel) */
 .ranch {
   background: var(--ivory);
 }
@@ -1633,6 +1727,10 @@ a.btn--whatsapp:hover {
   .invite-card__actions {
     flex-direction: column;
     align-items: stretch;
+  }
+
+  .invite-dates {
+    grid-template-columns: 1fr;
   }
 
   .sticky-book {

@@ -5,10 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Alpha Aura — A premium transformational experience of movement, energy, mindset, and connection. Sessions at Jewel Hotel rooftop, Tel Aviv."
+      content="Alpha Aura — a 70-minute immersive movement workshop at The Chapel, Jaffa Hotel in Old Jaffa, Tel Aviv. November 30 & December 21, 2026 · 6 PM · ₪220."
     />
     <meta name="theme-color" content="#1a1816" />
-    <title>Alpha Aura — Activate Your Inner Power</title>
+    <meta property="og:title" content="Alpha Aura — 11:11 Immersive Movement at The Chapel" />
+    <meta property="og:description" content="70-minute immersive movement workshop at The Chapel, Jaffa Hotel. November 30 & December 21, 2026 · 6 PM · ₪220." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="images/jaffa/hero-chapel.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <title>Alpha Aura — 11:11 Immersive Movement at The Chapel, Jaffa Hotel</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -16,7 +22,7 @@
       href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Jost:wght@400;500&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="css/styles.css?v=20261014l" />
+    <link rel="stylesheet" href="css/styles.css?v=20261127a" />
 
     <!-- Meta Pixel Code -->
     <script>
@@ -48,6 +54,57 @@
         src="https://www.facebook.com/tr?id=731067880081984&amp;ev=PageView&amp;noscript=1"
     /></noscript>
     <!-- End Meta Pixel Code -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Event",
+      "name": "Alpha Aura — 11:11 Immersive Movement Workshop",
+      "description": "A 70-minute immersive movement experience combining powerful music, guided movement, sensory activation, and meaningful connection.",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "location": {
+        "@type": "Place",
+        "name": "The Chapel, Jaffa Hotel",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "2 Louis Pasteur Street",
+          "addressLocality": "Tel Aviv-Yafo",
+          "postalCode": "6803602",
+          "addressCountry": "IL"
+        }
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "Alpha Aura",
+        "url": "https://alphaauraa.com/"
+      },
+      "offers": {
+        "@type": "AggregateOffer",
+        "priceCurrency": "ILS",
+        "lowPrice": "220",
+        "highPrice": "360",
+        "url": "https://bookday.io/alphaaura",
+        "availability": "https://schema.org/InStock"
+      },
+      "subEvent": [
+        {
+          "@type": "Event",
+          "name": "Alpha Aura — November 30, 2026",
+          "startDate": "2026-11-30T18:00:00+02:00",
+          "duration": "PT70M",
+          "location": "The Chapel, Jaffa Hotel"
+        },
+        {
+          "@type": "Event",
+          "name": "Alpha Aura — December 21, 2026",
+          "startDate": "2026-12-21T18:00:00+02:00",
+          "duration": "PT70M",
+          "location": "The Chapel, Jaffa Hotel"
+        }
+      ]
+    }
+    </script>
+
   </head>
   <body>
     <header class="header" id="header">
@@ -57,7 +114,7 @@
           <a href="#experience" data-i18n="nav.experience">Experience</a>
           <a href="#sessions" data-i18n="nav.sessions">Sessions</a>
           <a href="#eleven-eleven" data-i18n="nav.1111">11:11</a>
-          <a href="#jewel" data-i18n="nav.jewel">Jewel Hotel</a>
+          <a href="#chapel" data-i18n="nav.jewel">The Chapel</a>
           <a href="#atmosphere" data-i18n="nav.atmosphere">Atmosphere</a>
         </nav>
         <div class="header__actions">
@@ -67,7 +124,7 @@
             <button type="button" class="lang-switch__btn" data-lang="fr" aria-pressed="false">FR</button>
           </div>
           <a
-            href="https://api.whatsapp.com/send?phone=972523754891&text=Hello%2C%20I%27d%20like%20to%20learn%20more%20about%20Alpha%20Aura%20and%20book%20a%20session."
+            href="https://api.whatsapp.com/send?phone=972523754891&text=Hello%2C%20I%27d%20like%20to%20learn%20more%20about%20Alpha%20Aura%20at%20The%20Chapel%2C%20Jaffa%20Hotel%20and%20book%20a%20session."
             class="btn btn--ghost btn--sm wa-link"
             data-i18n="cta.message"
             data-i18n-wa="wa.default"
@@ -82,7 +139,7 @@
             data-fb-label="Book Now"
             target="_blank"
             rel="noopener noreferrer"
-            >Book Now</a
+            >Book Your Experience</a
           >
           <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false">
             <span></span><span></span><span></span>
@@ -95,48 +152,57 @@
       <!-- 1. Hero -->
       <section class="hero" id="hero" aria-label="Hero">
         <div class="hero__media">
-          <img
-            src="images/workshop-energy.jpg"
-            alt="Alpha Aura rooftop workshop — group movement with headphones at golden hour"
-            width="1920"
-            height="1080"
-            fetchpriority="high"
-            decoding="async"
-          />
-          <!-- Replace with video when available:
-          <video autoplay muted loop playsinline poster="images/hero-rooftop.jpg">
-            <source src="videos/hero.mp4" type="video/mp4" />
+          <video
+            autoplay
+            muted
+            loop
+            playsinline
+            poster="images/jaffa/hero-chapel.jpg"
+            aria-hidden="true"
+          >
+            <source src="videos/hero-chapel.mp4" type="video/mp4" />
           </video>
-          -->
+          <picture>
+            <source srcset="images/jaffa/hero-chapel.webp" type="image/webp" />
+            <img
+              src="images/jaffa/hero-chapel.jpg"
+              alt="Alpha Aura immersive movement workshop inside The Chapel at Jaffa Hotel"
+              width="720"
+              height="1280"
+              fetchpriority="high"
+              decoding="async"
+              class="hero__fallback-img"
+            />
+          </picture>
         </div>
         <div class="hero__overlay" aria-hidden="true"></div>
         <div class="hero__content">
-          <p class="eyebrow reveal" data-i18n="hero.eyebrow">Premium Transformation</p>
-          <h1 class="reveal reveal-delay-1" data-i18n="hero.title">Activate Your Inner Power</h1>
+          <p class="eyebrow reveal" data-i18n="hero.eyebrow">11:11 Immersive Movement Workshop</p>
+          <h1 class="reveal reveal-delay-1 hero__title">
+            <span data-i18n="hero.title1">Step Out of Your Routine.</span><br />
+            <span data-i18n="hero.title2">Step Into Your Power.</span>
+          </h1>
           <p class="hero__sub reveal reveal-delay-2" data-i18n="hero.sub">
-            An immersive workshop with headphones — a premium transformational experience of movement, energy, music, and connection.
+            Discover Alpha Aura — a 70-minute immersive movement experience combining powerful music, guided movement, sensory activation, and meaningful connection.
           </p>
           <p class="hero__support reveal reveal-delay-2" data-i18n="hero.support">
-            Reconnect with confidence, clarity, and a higher frequency — in an intimate group experience.
-          </p>
-          <p class="hero__exclusive reveal reveal-delay-2" data-i18n="hero.exclusive">
-            Small groups. Limited places available.
+            The Chapel, Jaffa Hotel
           </p>
           <p class="hero__date reveal reveal-delay-2" data-i18n="hero.date">
-            Next workshop — November 6 · 9:30 AM
+            November 30 &amp; December 21 · 6 PM · 70 MIN
           </p>
           <div class="hero__ctas reveal reveal-delay-3">
             <a
               href="https://bookday.io/alphaaura"
               class="btn btn--primary bookday-link"
-              data-i18n="cta.bookSpot"
-              data-fb-label="Book Your Spot"
+              data-i18n="cta.bookExperience"
+              data-fb-label="Book Your Experience"
               target="_blank"
               rel="noopener noreferrer"
-              >Book Your Spot</a
+              >Book Your Experience</a
             >
             <a
-              href="https://api.whatsapp.com/send?phone=972523754891&text=Hello%2C%20I%27d%20like%20to%20learn%20more%20about%20Alpha%20Aura%20and%20book%20a%20session."
+              href="https://api.whatsapp.com/send?phone=972523754891&text=Hello%2C%20I%27d%20like%20to%20learn%20more%20about%20Alpha%20Aura%20at%20The%20Chapel%2C%20Jaffa%20Hotel%20and%20book%20a%20session."
               class="btn btn--secondary wa-link"
               data-i18n="cta.askWhatsapp"
               data-i18n-wa="wa.default"
@@ -164,22 +230,22 @@
         <div class="container desire">
           <div class="desire__visual reveal">
             <img
-              src="images/workshop-joy.jpg"
-              alt="Participant with headphones — joyful presence during Alpha Aura"
+              src="images/jaffa/chapel-architecture.jpg"
+              alt="Stained glass and stone architecture inside The Chapel at Jaffa Hotel"
               width="800"
               height="1000"
               loading="lazy"
             />
           </div>
           <div class="desire__copy reveal reveal-delay-1">
-            <p class="eyebrow" data-i18n="desire.eyebrow">Return to Yourself</p>
-            <h2 data-i18n="desire.title">Your energy is still there — waiting to be felt again</h2>
+            <p class="eyebrow" data-i18n="desire.eyebrow">What Is Alpha Aura</p>
+            <h2 data-i18n="desire.title">More Than Just Movement.</h2>
             <div class="gold-line"></div>
             <p class="lead" data-i18n="desire.lead">
-              In a world full of noise and distraction, it is easy to feel disconnected from your own energy.
+              Alpha Aura is an immersive experience where music, movement, energy, and emotions come together.
             </p>
             <p data-i18n="desire.body">
-              Alpha Aura helps you return to yourself — through movement, awareness, breath, mindset, and collective energy. Leave feeling more alive, present, and connected to your own power.
+              Through guided movement and sensory activation, you are invited to step away from your everyday routine, reconnect with yourself, and explore a different way to feel. Come as you are. Discover something new.
             </p>
           </div>
         </div>
@@ -245,24 +311,27 @@
       <!-- 4. The Alpha Aura Experience -->
       <section class="experience" id="experience">
         <div class="experience__image reveal">
-          <img
-            src="images/workshop-flow.jpg"
-            alt="Alpha Aura rooftop movement session with headphones at golden hour"
-            width="1200"
-            height="1400"
-            loading="lazy"
-          />
+          <picture>
+            <source srcset="images/jaffa/chapel-movement.webp" type="image/webp" />
+            <img
+              src="images/jaffa/chapel-movement.jpg"
+              alt="Alpha Aura immersive movement workshop inside The Chapel at Jaffa Hotel"
+              width="720"
+              height="1280"
+              loading="lazy"
+            />
+          </picture>
         </div>
         <div class="experience__copy reveal reveal-delay-1">
           <p class="eyebrow" data-i18n="experience.eyebrow">Feel It In Your Body</p>
           <h2 data-i18n="experience.title">The Alpha Aura Experience</h2>
           <p data-i18n="experience.p1">
-            Alignment, expansion, and inner power — felt in the body, not just understood in the mind.
+            More than just movement — music, energy, and emotions come together in one immersive journey.
           </p>
           <p data-i18n="experience.p2">
-            A morning workshop on a rooftop in the heart of Tel Aviv, with a view of the sea.
+            An evening workshop inside The Chapel at Jaffa Hotel — historic architecture, sensory activation, and collective presence in Old Jaffa.
           </p>
-          <p class="experience__tagline" data-i18n="experience.tagline">Start your day right.</p>
+          <p class="experience__tagline" data-i18n="experience.tagline">Come as you are. Discover something new.</p>
           <p class="exclusive-line" data-i18n="exclusive.intimate">An intimate experience. Limited places available.</p>
         </div>
       </section>
@@ -271,74 +340,120 @@
       <section class="section invite" id="reserve">
         <div class="container">
           <div class="invite-card reveal">
-            <p class="eyebrow" data-i18n="invite.eyebrow">Your Next Experience Awaits</p>
-            <h2 data-i18n="invite.title">11:11 Signature Experience</h2>
+            <p class="eyebrow" data-i18n="invite.eyebrow">Reserve Your Place</p>
+            <h2 data-i18n="invite.title">11:11 Immersive Movement Workshop</h2>
             <div class="gold-line gold-line--center"></div>
             <p class="invite-card__lead" data-i18n="invite.lead">
-              70 minutes of movement, energy, connection, and transformation — designed to reconnect you with your inner power.
+              70 minutes of immersive movement, music, sensory activation, and connection — at The Chapel, Jaffa Hotel.
             </p>
-            <p class="invite-card__date" data-i18n="invite.date">Next workshop — November 6 · 9:30 AM</p>
-            <p class="invite-card__price"><span data-i18n="invite.price">₪180</span> <span data-i18n="invite.per">/ person</span></p>
+
+            <div class="invite-dates" role="list">
+              <article class="invite-date" role="listitem">
+                <h3 data-i18n="invite.date1">November 30, 2026</h3>
+                <p data-i18n="invite.date1meta">6:00 PM · 70 minutes</p>
+                <a
+                  href="https://bookday.io/alphaaura"
+                  class="btn btn--primary bookday-link"
+                  data-i18n="cta.reserve"
+                  data-fb-label="Reserve — November 30"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Reserve Your Spot</a
+                >
+              </article>
+              <article class="invite-date" role="listitem">
+                <h3 data-i18n="invite.date2">December 21, 2026</h3>
+                <p data-i18n="invite.date2meta">6:00 PM · 70 minutes</p>
+                <a
+                  href="https://bookday.io/alphaaura"
+                  class="btn btn--primary bookday-link"
+                  data-i18n="cta.reserve"
+                  data-fb-label="Reserve — December 21"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Reserve Your Spot</a
+                >
+              </article>
+            </div>
+
+            <div class="invite-pricing">
+              <p class="invite-card__price"><span data-i18n="invite.price">₪220</span> <span data-i18n="invite.per">/ person</span></p>
+              <p class="invite-duo"><span data-i18n="invite.duoLabel">Bring a Friend</span> — <strong data-i18n="invite.duo">₪360 for two</strong></p>
+            </div>
             <p class="invite-card__note" data-i18n="invite.note">Limited places per session. Secure your place while it lasts.</p>
             <div class="invite-card__actions">
               <a
                 href="https://bookday.io/alphaaura"
                 class="btn btn--primary bookday-link"
-                data-i18n="cta.bookSpot"
-                data-fb-label="Book Your Spot"
+                data-i18n="cta.bookExperience"
+                data-fb-label="Book Your Experience"
                 target="_blank"
                 rel="noopener noreferrer"
-                >Book Your Spot</a
+                >Book Your Experience</a
               >
               <a
-                href="https://api.whatsapp.com/send?phone=972523754891&text=Hello%2C%20I%27d%20like%20to%20learn%20more%20about%20Alpha%20Aura%20and%20book%20a%20session."
+                href="https://api.whatsapp.com/send?phone=972523754891&text=Hello%2C%20I%27d%20like%20the%20Bring%20a%20Friend%20offer%20(%E2%82%AA360%20for%20two)%20for%20Alpha%20Aura%20at%20The%20Chapel."
                 class="btn btn--secondary wa-link"
-                data-i18n="cta.askWhatsapp"
-                data-i18n-wa="wa.default"
+                data-i18n="cta.bringFriend"
+                data-i18n-wa="wa.duo"
                 target="_blank"
                 rel="noopener noreferrer"
-                >Ask Us on WhatsApp</a
+                >Bring a Friend</a
               >
             </div>
           </div>
         </div>
       </section>
 
-      <!-- 5. Jewel Hotel — Featured Location -->
-      <section class="section ranch" id="jewel">
+      <!-- 5. The Chapel, Jaffa Hotel — Featured Location -->
+      <section class="section ranch" id="chapel">
         <div class="container">
           <div class="ranch-intro reveal">
             <p class="eyebrow" data-i18n="jewel.eyebrow">Featured Location</p>
-            <h2 data-i18n="jewel.title">Alpha Aura at Jewel Hotel</h2>
+            <h2 data-i18n="jewel.title">An Extraordinary Experience. An Iconic Location.</h2>
             <p class="lead" data-i18n="jewel.lead">
-              An elevated rooftop experience in the heart of Tel Aviv — with open sky, city energy, and a view of the sea.
+              Set within the breathtaking historic Chapel at Jaffa Hotel, this Alpha Aura experience brings together movement, music, and energy in an extraordinary architectural setting.
             </p>
           </div>
 
           <div class="ranch-hero reveal">
-            <img
-              src="images/workshop-sunset-sea.jpg"
-              alt="Alpha Aura rooftop workshop overlooking the sea at sunset"
-              loading="lazy"
-            />
+            <picture>
+              <source srcset="images/jaffa/hero-chapel.webp" type="image/webp" />
+              <img
+                src="images/jaffa/hero-chapel.jpg"
+                alt="Alpha Aura workshop inside The Chapel at Jaffa Hotel"
+                loading="lazy"
+              />
+            </picture>
             <div class="ranch-hero__caption">
-              <p class="eyebrow" data-i18n="jewel.hero.eyebrow">On the Hotel Rooftop</p>
+              <p class="eyebrow" data-i18n="jewel.hero.eyebrow">The Chapel</p>
               <p data-i18n="jewel.hero.caption">
-                High above the city, movement and connection meet the horizon — a refined urban sanctuary with the Mediterranean in sight.
+                Discover a unique atmosphere where history, beauty, and human connection meet.
               </p>
             </div>
           </div>
 
           <div class="ranch-story ranch-story--copy-only">
             <div class="ranch-story__copy reveal">
-              <p class="eyebrow" data-i18n="jewel.why.eyebrow">Central Tel Aviv</p>
-              <h3 data-i18n="jewel.why.title">Why Jewel Hotel</h3>
+              <p class="eyebrow" data-i18n="jewel.why.eyebrow">Old Jaffa, Tel Aviv</p>
+              <h3 data-i18n="jewel.why.title">Why The Chapel</h3>
               <div class="gold-line"></div>
               <p class="lead" data-i18n="jewel.why.lead">
-                Located in the center of Tel Aviv, Jewel Hotel offers a rare setting for Alpha Aura: a hotel rooftop open to the sky, with a sea view that expands the experience.
+                The Chapel at Jaffa Hotel is a meticulously restored architectural masterpiece — vaulted ceilings, stained glass, and a rare fusion of heritage and design in the heart of Old Jaffa.
               </p>
               <p data-i18n="jewel.why.body">
-                Here, the energy of the city softens into presence. Light, air, and the horizon become part of the journey — an elevated space for activation, clarity, and collective momentum. During the workshop, each participant wears headphones for a fully immersive, music-guided experience without leaving the heart of Tel Aviv.
+                Here, the weight of history softens into presence. Stone arches, warm light, and immersive sound become part of the journey — an elevated space for activation, clarity, and collective momentum. Each participant wears headphones for a fully immersive, music-guided experience.
+              </p>
+              <p class="chapel-address">
+                <span data-i18n="jewel.address">2 Louis Pasteur Street, Tel Aviv–Yafo</span>
+                ·
+                <a
+                  href="https://maps.google.com/?q=The+Jaffa+Hotel+2+Louis+Pasteur+Street+Tel+Aviv"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-i18n="jewel.directions"
+                  >Get Directions</a
+                >
               </p>
             </div>
           </div>
@@ -346,38 +461,47 @@
           <div class="ranch-pillars">
             <article class="ranch-pillar reveal">
               <div class="ranch-pillar__img">
-                <img src="images/workshop-guide.jpg" alt="Guided rooftop session with sea view and headphones" loading="lazy" />
+                <picture>
+                  <source srcset="images/jaffa/chapel-architecture.webp" type="image/webp" />
+                  <img src="images/jaffa/chapel-architecture.jpg" alt="Stained glass and stone details in The Chapel" loading="lazy" />
+                </picture>
               </div>
-              <h3 data-i18n="jewel.sea.title">Sea View</h3>
+              <h3 data-i18n="jewel.sea.title">Historic Architecture</h3>
               <p data-i18n="jewel.sea.body">
-                Practice with the Mediterranean as your backdrop — a sense of openness and expansion that mirrors the inner journey of Alpha Aura.
+                Soaring vaults, stained glass, and checkered marble — a setting that elevates every moment of the workshop.
               </p>
             </article>
             <article class="ranch-pillar reveal reveal-delay-1">
               <div class="ranch-pillar__img">
-                <img src="images/workshop-friends.jpg" alt="Friends sharing a rooftop workshop with headphones" loading="lazy" />
+                <picture>
+                  <source srcset="images/jaffa/chapel-energy.webp" type="image/webp" />
+                  <img src="images/jaffa/chapel-energy.jpg" alt="Sensory movement with silk scarves and headphones in The Chapel" loading="lazy" />
+                </picture>
               </div>
-              <h3 data-i18n="jewel.rooftop.title">Hotel Rooftop</h3>
+              <h3 data-i18n="jewel.rooftop.title">Immersive Sound</h3>
               <p data-i18n="jewel.rooftop.body">
-                Sessions take place on the rooftop of Jewel Hotel — an elevated, refined setting for presence, movement, and collective energy. Headphones are used throughout the workshop so the soundtrack guides you into deeper focus above the city.
+                Headphones guide you through the soundtrack so music, movement, and sensation stay intimate — even inside a grand hall.
               </p>
             </article>
             <article class="ranch-pillar reveal reveal-delay-2">
               <div class="ranch-pillar__img">
-                <img src="images/sensory-closeup.jpg" alt="Urban sanctuary and inner presence with headphones" loading="lazy" />
+                <picture>
+                  <source srcset="images/jaffa/chapel-altar.webp" type="image/webp" />
+                  <img src="images/jaffa/chapel-altar.jpg" alt="Altar and historic interior of The Chapel at Jaffa Hotel" loading="lazy" />
+                </picture>
               </div>
-              <h3 data-i18n="jewel.city.title">In the City Center</h3>
+              <h3 data-i18n="jewel.city.title">Old Jaffa</h3>
               <p data-i18n="jewel.city.body">
-                Easy to reach in central Tel Aviv, yet removed from street-level noise — a private-feeling rooftop space for transformation within the pulse of the city.
+                Steps from the sea and the soul of Jaffa — easy to reach, yet removed from everyday noise.
               </p>
             </article>
           </div>
 
           <div class="ranch-cta reveal">
-            <p class="eyebrow" data-i18n="jewel.cta.eyebrow">Begin on the Rooftop</p>
-            <h3 data-i18n="jewel.cta.title">City light. Sea horizon. Your inner power — activated above Tel Aviv.</h3>
+            <p class="eyebrow" data-i18n="jewel.cta.eyebrow">Begin at The Chapel</p>
+            <h3 data-i18n="jewel.cta.title">History. Beauty. Your inner power — activated in Old Jaffa.</h3>
             <p data-i18n="jewel.cta.body">
-              Jewel Hotel is one of our featured Alpha Aura locations — ideal when you want the full experience in the heart of the city, on a rooftop overlooking the sea.
+              The Chapel, Jaffa Hotel — Old Jaffa, Tel Aviv. An iconic location for the Alpha Aura 11:11 Immersive Movement Workshop.
             </p>
             <p class="exclusive-line exclusive-line--center" data-i18n="exclusive.small">Small groups. Powerful energy.</p>
           </div>
@@ -396,13 +520,13 @@
           <div class="sessions-grid">
             <article class="session-card reveal">
               <div class="session-card__img">
-                <img src="images/session-group.jpg" alt="Regular class movement session with headphones" loading="lazy" />
+                <img src="images/jaffa/chapel-detail.jpg" alt="Individual immersive movement experience at The Chapel" loading="lazy" />
               </div>
               <div class="session-card__body">
                 <p class="session-card__label" data-i18n="sessions.opt1.label">Option 01</p>
-                <h3 data-i18n="sessions.opt1.title">Regular Class</h3>
+                <h3 data-i18n="sessions.opt1.title">Individual Experience</h3>
                 <p data-i18n="sessions.opt1.body">
-                  For individuals who want to join an open Alpha Aura session and experience the energy of the group.
+                  Join an open Alpha Aura session at The Chapel — ₪220 per person for 70 minutes of immersive movement.
                 </p>
                 <a
                   href="https://bookday.io/alphaaura"
@@ -417,28 +541,28 @@
             </article>
             <article class="session-card reveal reveal-delay-1">
               <div class="session-card__img">
-                <img src="images/atmosphere/04-pure-joy.jpg" alt="Private session — joyful immersion with headphones" loading="lazy" />
+                <img src="images/jaffa/chapel-flow.jpg" alt="Bring a friend to Alpha Aura at The Chapel" loading="lazy" />
               </div>
               <div class="session-card__body">
                 <p class="session-card__label" data-i18n="sessions.opt2.label">Option 02</p>
-                <h3 data-i18n="sessions.opt2.title">Private Session</h3>
+                <h3 data-i18n="sessions.opt2.title">Bring a Friend</h3>
                 <p data-i18n="sessions.opt2.body">
-                  A personalized Alpha Aura experience for those who want a deeper, more intimate transformational journey.
+                  Share the experience — ₪360 for two. Perfect for friends who want to step into something new together.
                 </p>
                 <a
-                  href="https://api.whatsapp.com/send?phone=972523754891&text=Hello%2C%20I%27d%20like%20to%20ask%20about%20a%20Private%20Alpha%20Aura%20session."
-                  class="btn btn--outline wa-link"
-                  data-i18n="cta.private"
-                  data-i18n-wa="wa.private"
+                  href="https://bookday.io/alphaaura"
+                  class="btn btn--outline bookday-link"
+                  data-i18n="cta.bringFriend"
+                  data-fb-label="Bring a Friend"
                   target="_blank"
                   rel="noopener noreferrer"
-                  >Ask About Private Session</a
+                  >Bring a Friend</a
                 >
               </div>
             </article>
             <article class="session-card reveal reveal-delay-2">
               <div class="session-card__img">
-                <img src="images/hero-rooftop.jpg" alt="Private group experience on a rooftop overlooking the sea" loading="lazy" />
+                <img src="images/jaffa/chapel-presence.jpg" alt="Private group Alpha Aura experience at The Chapel" loading="lazy" />
               </div>
               <div class="session-card__body">
                 <p class="session-card__label" data-i18n="sessions.opt3.label">Option 03</p>
@@ -464,7 +588,7 @@
       <!-- 7. 11:11 Experience -->
       <section class="experience-1111 section--dark" id="eleven-eleven">
         <div class="experience-1111__bg" aria-hidden="true">
-          <img src="images/collective-rooftop.jpg" alt="" loading="lazy" />
+          <img src="images/jaffa/chapel-energy.jpg" alt="" loading="lazy" />
         </div>
         <div class="experience-1111__overlay" aria-hidden="true"></div>
         <div class="container experience-1111__inner">
@@ -487,7 +611,7 @@
             </ul>
             <p class="ranch-note">
               <span data-i18n="e1111.note">Available at our featured location —</span>
-              <a href="#jewel" data-i18n="e1111.noteJewel">Jewel Hotel</a>
+              <a href="#chapel" data-i18n="e1111.noteJewel">The Chapel, Jaffa Hotel</a>
             </p>
             <p class="exclusive-line" data-i18n="exclusive.secure">Secure your place in the next Alpha Aura session.</p>
             <div class="cta-pair">
@@ -542,25 +666,26 @@
           <div class="gallery-header reveal">
             <p class="eyebrow" data-i18n="atmosphere.eyebrow">The Atmosphere</p>
             <h2 data-i18n="atmosphere.title">Feel the Energy Before You Arrive</h2>
-            <p class="lead" data-i18n="atmosphere.lead">Movement. Connection. Rooftop light. Human moments that stay with you.</p>
+            <p class="lead" data-i18n="atmosphere.lead">Movement. Connection. Chapel light. Human moments that stay with you.</p>
           </div>
           <div class="gallery-grid">
             <figure class="gallery-item gallery-item--feature reveal">
-              <img src="images/atmosphere/13-live-class.jpg" alt="Live Alpha Aura movement class with collective energy" loading="lazy" />
-              <figcaption class="gallery-item__caption" data-i18n="cap.liveClass">Live class energy</figcaption>
+              <img src="images/jaffa/hero-chapel.jpg" alt="Live Alpha Aura session inside The Chapel" loading="lazy" />
+              <figcaption class="gallery-item__caption" data-i18n="cap.chapel">The Chapel</figcaption>
             </figure>
             <figure class="gallery-item reveal reveal-delay-2">
-              <img src="images/atmosphere/01-rooftop-connection.jpg" alt="Rooftop connection moment between participants" loading="lazy" />
-              <figcaption class="gallery-item__caption" data-i18n="cap.rooftop">Rooftop connection</figcaption>
+              <img src="images/jaffa/chapel-architecture.jpg" alt="Historic stained glass in The Chapel" loading="lazy" />
+              <figcaption class="gallery-item__caption" data-i18n="cap.architecture">Historic details</figcaption>
             </figure>
             <figure class="gallery-item reveal reveal-delay-2">
-              <img src="images/atmosphere/02-movement-headphones.jpg" alt="Woman feeling the music through headphones" loading="lazy" />
-              <figcaption class="gallery-item__caption" data-i18n="cap.rhythm">Feel the rhythm</figcaption>
+              <img src="images/jaffa/chapel-energy.jpg" alt="Sensory energy with silk scarves at The Chapel" loading="lazy" />
+              <figcaption class="gallery-item__caption" data-i18n="cap.energyScarves">Sensory energy</figcaption>
             </figure>
             <figure class="gallery-item reveal reveal-delay-2">
-              <img src="images/atmosphere/03-energy-in-motion.jpg" alt="Dynamic movement during session" loading="lazy" />
+              <img src="images/jaffa/chapel-movement.jpg" alt="Guided movement with headphones in The Chapel" loading="lazy" />
               <figcaption class="gallery-item__caption" data-i18n="cap.energyMotion">Energy in motion</figcaption>
             </figure>
+
             <figure class="gallery-item reveal reveal-delay-3">
               <img src="images/movement.jpg" alt="Expressive movement at golden hour" loading="lazy" />
               <figcaption class="gallery-item__caption" data-i18n="cap.joy">Pure joy</figcaption>
@@ -646,10 +771,11 @@
         href="https://bookday.io/alphaaura"
         class="btn btn--primary bookday-link"
         data-i18n="cta.bookSpot"
-        data-fb-label="Book Your Spot — Sticky"
+        data-fb-label="Book Your Experience — Sticky"
+        data-i18n="cta.bookExperience"
         target="_blank"
         rel="noopener noreferrer"
-        >Book Your Spot</a
+        >Book Your Experience</a
       >
     </div>
 
@@ -672,8 +798,8 @@
     <script>
       document.getElementById("year").textContent = new Date().getFullYear();
     </script>
-    <script src="js/config.js?v=20261101a"></script>
-    <script src="js/i18n.js?v=20261101a"></script>
-    <script src="js/main.js?v=20261101a"></script>
+    <script src="js/config.js?v=20261127a"></script>
+    <script src="js/i18n.js?v=20261127a"></script>
+    <script src="js/main.js?v=20261127a"></script>
   </body>
 </html>
